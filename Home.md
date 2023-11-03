@@ -1,1 +1,1 @@
-Welcome to the divinoticket-help wiki!
+Como podemos te ajudar?
